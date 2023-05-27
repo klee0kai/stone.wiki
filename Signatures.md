@@ -1,4 +1,3 @@
-# Signatures 
 
 The entire library works on the principle of code generation, an annotation processor.
 In order for the program to assemble correctly, it is necessary to correctly create DI components, as well as adhere to certain signatures for various methods and classes.

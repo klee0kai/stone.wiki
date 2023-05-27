@@ -1,4 +1,3 @@
-# Wrapping
 
 What if your class doesn't want to hold objects. And each time to take them from DI.
 This may be necessary for the most memory-resistant systems and programs.

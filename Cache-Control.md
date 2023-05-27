@@ -1,6 +1,4 @@
 
-# Cache control 
-
 The provided objects in Stone are cached, and with the help of various types of links.
 In some cases, when using objects, it is necessary to explicitly clean up objects from DI.
 

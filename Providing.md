@@ -1,5 +1,3 @@
-# Providing 
-
 To use objects from everywhere, you need to use in DI.
 In order for DI to provide objects, for them, first of all, you need to describe the generation.
 

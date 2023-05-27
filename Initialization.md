@@ -1,6 +1,4 @@
 
-# Initialization 
-
 The library supports DI component initialization: installation of dependencies and module instances.
 The main feature of the initialization process is that the library supports hot swapping of its main components.
 There are no builders in the library, all initialization methods are defined by creating initialization methods in the component.

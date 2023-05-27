@@ -1,5 +1,3 @@
-# Quick Start
-
 Stone is a universal DI library designed specifically for jvm.
 Removed the need to use scopes and sub-components.
 DI caches provided objects with: weak/soft/strong references.
