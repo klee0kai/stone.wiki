@@ -3,6 +3,8 @@
 DI library based on working with weak/soft/strong jvm references.
 
 
+Start [on the java way](./java_way/start.md) or [on the Kotlin way](./kotlin_way/start.md).
+
 ## Reuse
 
 I think those who develop applications for jvm at some point face one problem - lack of memory.
