@@ -257,7 +257,7 @@ val sunFromDI = DI.sun()
 println("sunFromDI $sunFromDI")
 ```
 
-Resetting object binding can be done through [cache management](./cache_contol.md).
+Resetting object binding can be done through [cache control](kotlin_cache_contol).
 
 ```
 As of version 1.0.3, binding does not support either qualifiers or identifiers.

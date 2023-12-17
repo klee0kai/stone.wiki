@@ -18,17 +18,17 @@
 
 # Kotlin Way
 
-[Quick start](./kotlin_way/start.md)	 
+[Quick start](kotlin_start)	 
 
-[Providing](./kotlin_way/provide.md)
+[Providing](kotlin_provide)
  
-[Initialization](./kotlin_way/init.md)
+[Initialization](kotlin_init)
  
-[Cache Control](./kotlin_way/cache_contol.md)
+[Cache Control](kotlin_cache_contol)
  
-[Wrapping](./kotlin_way/wrapping.md)
+[Wrapping](kotlin_wrapping)
 
-[Signatures](./kotlin_way/signatures.md)	
+[Signatures](kotlin_signatures)	
 
 
 
