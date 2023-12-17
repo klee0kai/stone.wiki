@@ -4,17 +4,17 @@
 
 # Java Way 
 
-[Quick start](./java_way/start.md)	 
+[Quick start](java_start)	 
 
-[Providing](./java_way/provide.md)
+[Providing](java_provide)
  
-[Initialization](./java_way/init.md)
+[Initialization](java_init)
  
-[Cache Control](./java_way/cache_contol.md)
+[Cache Control](java_cache_contol)
  
-[Wrapping](./java_way/wrapping.md)
+[Wrapping](java_wrapping)
 
-[Signatures](./java_way/signatures.md)	
+[Signatures](java_signatures)	
 
 # Kotlin Way
 

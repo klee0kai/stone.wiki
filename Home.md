@@ -3,7 +3,7 @@
 DI library based on working with weak/soft/strong jvm references.
 
 
-Start [on the java way](./java_way/start.md) or [on the Kotlin way](./kotlin_way/start.md).
+Start [on the java way](./java_start) or [on the Kotlin way](./kotlin_start).
 
 ## Reuse
 
